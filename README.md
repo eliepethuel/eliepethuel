@@ -121,12 +121,12 @@ class Elie:
 ## ⚡ Activité récente
 
 <!--START_SECTION:activity-->
-1. ⬆️ A poussé du code sur [POINTQR](https://github.com/eliepethuel/POINTQR)
-2. 🌿 A créé la branche `docs/step-0-acceptance` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
-3. 🌿 A créé la branche `feat/front-subscription` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
-4. 🌿 A créé la branche `feat/offer-functions` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
-5. 🌿 A créé la branche `chore/api-contract-offers` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
-6. 🌿 A créé la branche `fix/e2e-after-signup` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
+1. 🌿 A créé la branche `feat/billing` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
+2. 🌿 A créé la branche `feat/feexpay-client` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
+3. 🌿 A créé la branche `feat/collective-join-codes` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
+4. ⬆️ A poussé du code sur [POINTQR](https://github.com/eliepethuel/POINTQR)
+5. 🌿 A créé la branche `chore/remove-demo-data` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
+6. 🌿 A créé la branche `docs/pwa-honest-limits` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
 <!--END_SECTION:activity-->
 
 ---
