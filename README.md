@@ -121,8 +121,8 @@ class Elie:
 ## ⚡ Activité récente
 
 <!--START_SECTION:activity-->
-1. 🌿 A créé la branche `feat/feexpay-checkout` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
-2. ⬆️ A poussé du code sur [POINTQR](https://github.com/eliepethuel/POINTQR)
+1. ⬆️ A poussé du code sur [POINTQR](https://github.com/eliepethuel/POINTQR)
+2. 🌿 A créé la branche `feat/feexpay-checkout` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
 3. 🌿 A créé la branche `test/e2e-four-roles` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
 4. 🌿 A créé la branche `feat/four-company-roles` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
 5. 🌿 A créé la branche `feat/subscription-read-only` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
