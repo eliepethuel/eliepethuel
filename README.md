@@ -122,11 +122,11 @@ class Elie:
 
 <!--START_SECTION:activity-->
 1. ⬆️ A poussé du code sur [POINTQR](https://github.com/eliepethuel/POINTQR)
-2. 🌿 A créé la branche `chore/release-1.21.0` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
-3. 🌿 A créé la branche `chore/faster-releases` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
-4. 🌿 A créé la branche `feat/file-backups` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
-5. 🌿 A créé la branche `feat/schedule-several-reports` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
-6. 🌿 A créé la branche `feat/avatars-admin-checkin` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
+2. 🌿 A créé la branche `chore/release-1.20.0` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
+3. 🌿 A créé la branche `chore/release-1.21.0` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
+4. 🌿 A créé la branche `chore/faster-releases` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
+5. 🌿 A créé la branche `feat/file-backups` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
+6. 🌿 A créé la branche `feat/schedule-several-reports` sur [POINTQR](https://github.com/eliepethuel/POINTQR)
 <!--END_SECTION:activity-->
 
 ---
